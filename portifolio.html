@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Web Developer Portfolio</title>
+    <link rel="stylesheet" href="portifolio.css">
+    <!-- Font Awesome for clean icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Dev<span>Craft</span></a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Work</a>
+                <a href="#contact" class="btn-cta">Hire Me</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="about" class="hero">
+        <div class="hero-content">
+            <h1>Building Dynamic, High-Performance Web Solutions</h1>
+            <p>I specialize in translating complex business requirements into clean, responsive, and secure web applications. Proficient across full-stack development tools to optimize your digital presence.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn-primary">View My Work</a>
+                <a href="#contact" class="btn-secondary">Let's Talk Business</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <h2>What I Deliver</h2>
+        <div class="services-list">
+            <div class="service-item">
+                <i class="fa-solid fa-code"></i>
+                <h3>Full-Stack Web Applications</h3>
+                <p>Robust backend architectures built with PHP and Python paired with optimized MySQL database designs for security and speed.</p>
+            </div>
+            <div class="service-item">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Responsive Front-End UI</h3>
+                <p>Interactive, pixel-perfect user interfaces engineered with clean HTML, CSS, and modern asynchronous JavaScript.</p>
+            </div>
+            <div class="service-item">
+                <i class="fa-solid fa-rocket"></i>
+                <h3>Performance Optimization</h3>
+                <p>Refactoring legacy source code to adhere to DRY principles, slashing page load speeds and boosting user retention.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase Section (List-Based Layout) -->
+    <section id="projects" class="projects">
+        <h2>Featured Client Solutions</h2>
+        <div class="project-showcase">
+            
+            <div class="project-block">
+                <div class="project-info">
+                    <span class="project-tag">E-Commerce & Freelance Marketplace</span>
+                    <h3>High-Traffic Marketplace UI</h3>
+                    <p>A content-heavy, long-scroll landing platform designed for rapid conversion. Features responsive layouts, service categorization, and smooth client-side filtering.</p>
+                    <ul class="tech-used">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript (ES6)</li>
+                    </ul>
+                    <a href="#" class="project-link">View Live Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-info">
+                    <span class="project-tag">Educational App / Interactive Logic</span>
+                    <h3>ConceptClarity CBC Revision Hub</h3>
+                    <p>An interactive, offline-capable client-side web application built for student revision. Features dynamic mathematics quiz modules and state persistence via LocalStorage.</p>
+                    <ul class="tech-used">
+                        <li>JavaScript</li>
+                        <li>JSON</li>
+                        <li>CSS Layouts</li>
+                    </ul>
+                    <a href="#" class="project-link">View Live Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+            <div class="project-block">
+                <div class="project-info">
+                    <span class="project-tag">Utility Tool / Modular Architecture</span>
+                    <h3>Multi-Theme Calculator Web App</h3>
+                    <p>A lightweight, mobile-first calculation tool built with strict adherence to the DRY (Don't Repeat Yourself) principle. Uses single reusable component scripts to handle button grid arrays.</p>
+                    <ul class="tech-used">
+                        <li>HTML5</li>
+                        <li>Vanilla JS</li>
+                        <li>CSS Variables</li>
+                    </ul>
+                    <a href="#" class="project-link">View Live Project <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <h2>Let's Launch Your Project</h2>
+            <p>Have a website requirement, an app idea, or a business platform that needs building? Send over a message and let's discuss budget and timelines.</p>
+            
+            <!-- Replace 'your-email@example.com' with your actual email address -->
+            <form action="https://formsubmit.co/your-email@example.com" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email Address" required>
+                <textarea name="message" rows="6" placeholder="Project details, timeline, and estimated budget..." required></textarea>
+                <button type="submit" class="btn-submit">Send Project Brief</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 DevCraft. Handcrafted with optimal performance.</p>
+    </footer>
+
+    <script src="portfolio.js"></script>
+</body>
+</html>
